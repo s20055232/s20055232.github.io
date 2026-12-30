@@ -4,6 +4,8 @@ main:
     # url: https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
   - title: "About"
     url: /about/
+  - title: "旅行手帳"
+    url: /travel/
   # - title: "Sample Posts"
   #   url: /year-archive/
   # - title: "Sample Collections"
